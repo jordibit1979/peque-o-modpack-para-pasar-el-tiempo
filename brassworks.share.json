@@ -4,7 +4,7 @@
   "format": "packwiz",
   "pack_name": "pequeño modpack para pasar el tiempo",
   "author": "",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "selection": {
     "mods": [
       "resourcepacks/Fancy Crops v1.3.zip",
