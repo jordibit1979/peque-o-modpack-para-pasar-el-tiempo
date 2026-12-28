@@ -377,8 +377,8 @@ hash = "dd70dea516c14a8eb71732c3281fd5c86e25078031daff30f72023664ae51451"
 metafile = true
 
 [[files]]
-file = "mods/sodium-neoforge-0-8-14-beta-3-mc1-21-1.pw.toml"
-hash = "2edb73940ba20f2909e6696d18d3d4d923a26311cbb8ba76e380d0b952b6fe6c"
+file = "mods/sodium-neoforge-0-8-13-mc1-21-1.pw.toml"
+hash = "2fc4543e3391818693edc77cb6eda4456b8b514d0b6d0dca1d94389dbe816d22"
 metafile = true
 
 [[files]]

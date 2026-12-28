@@ -1,12 +1,12 @@
 name = "pequeño modpack para pasar el tiempo"
 author = ""
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f9eaa9ee28b35f8d071135b543038c57223eb4cb5973b0a66e54ab55d2190902"
+hash = "d0f1a44b0d055805c3c7f30dc0c79f4d352e7f328f37c744ae336453b26f957d"
 
 [versions]
 minecraft = "1.21.1"
