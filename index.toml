@@ -87,11 +87,6 @@ hash = "a5aee268bbef3147f5bbb3d0cd25141e355b3148de9aa01c33a4688834d0c931"
 metafile = true
 
 [[files]]
-file = "mods/create-confectionery1-21-1-v1-1-3b.pw.toml"
-hash = "4cd1d3d2a51d3b4019cdc7d865b0e5488b9121a6448a67de640d61d094cb44d6"
-metafile = true
-
-[[files]]
 file = "mods/create-connected-1-3-4-mc1-21-1.pw.toml"
 hash = "43745464eae97a5bba85b64fc6ff260b9267bd5407ee046ed57f6f57e8a5be0d"
 metafile = true
@@ -217,18 +212,8 @@ hash = "1ea1395dc3e2daa158a1851aa00e193f5d3518e8b9168096a9ed7a2531eeea93"
 metafile = true
 
 [[files]]
-file = "mods/creategoggles-1-21-1-6-1-1-neoforge.pw.toml"
-hash = "9c33ff3bcce92c79670ae7771b2f917a86e0d4eda3910425364ca95b77a9bced"
-metafile = true
-
-[[files]]
 file = "mods/createnuclear-2-0-2-neoforge.pw.toml"
 hash = "c2e96d88e32c657dc52a7d91c504cd42db9f84162da9934e87e1c3d711c00ade"
-metafile = true
-
-[[files]]
-file = "mods/createoreexcavation-1-21-1-6-8.pw.toml"
-hash = "a8e1c390dfecc7f280cd3d0b58ec5dbc603860b4eff1d71f734ec8870690f778"
 metafile = true
 
 [[files]]
