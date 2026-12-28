@@ -1,0 +1,14 @@
+name = "pequeño modpack para pasar el tiempo"
+author = ""
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f9eaa9ee28b35f8d071135b543038c57223eb4cb5973b0a66e54ab55d2190902"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = ""
+unsup = "1.2.5"

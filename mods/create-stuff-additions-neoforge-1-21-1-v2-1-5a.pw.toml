@@ -1,0 +1,12 @@
+name = "Create Stuff 'N Additions"
+filename = "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 466792
+file-id = 9968955

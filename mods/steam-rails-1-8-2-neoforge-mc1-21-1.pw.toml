@@ -1,0 +1,12 @@
+name = "Create: Steam 'n' Rails"
+filename = "Steam_Rails-1.8.2-neoforge-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "42dde165eb6f6539b9ca3eca6060db6912d5db40"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 688231
+file-id = 10639270
